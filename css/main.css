@@ -1,0 +1,12 @@
+:root{
+    /* =====color===== */
+    --coffee-color:#3F181C;
+    --white-color:#fff;
+    --orange-color:#F29119;
+    --light-pink:#FBF4F6;
+    /* =====font size===== */
+    --biggest-heading-size:32px;
+    --name-size:24px;
+    --paragraph-size:16px;
+    --btn-padding:10px 40px;
+}
